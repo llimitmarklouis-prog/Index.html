@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Parisienne&display=swap');
+
+.name {
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    font-style: 'arial';
+    color: rgb(0, 0, 0);
+}
+.name-text {
+    background-color: beige; 
+    background-size: 200px;
+    padding: 20px;
+    border-radius: 10px; 
+    display: flex; 
+    justify-content: center;
+}
+.image {
+     display: flex;
+    justify-content: center;
+}
+.Discription {
+    font-size: 20px;
+    font-style: 'arial';
+    text-align: center;
+    position: relative;
+    margin-left: 200px;
+    margin-right: 200px;
+}
